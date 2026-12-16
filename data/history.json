@@ -94,5 +94,11 @@
     "status": "ONLINE",
     "status_code": 200,
     "response_time": 438.2
+  },
+  {
+    "timestamp": "2026-12-16T23:21:25.757621+00:00",
+    "status": "ONLINE",
+    "status_code": 200,
+    "response_time": 326.49
   }
 ]
