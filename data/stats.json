@@ -1,12 +1,12 @@
 {
   "website": "https://citystew.com",
   "availability": 100.0,
-  "average_response_ms": 363.13,
-  "total_checks": 69,
+  "average_response_ms": 364.5,
+  "total_checks": 70,
   "status": "ONLINE",
   "last_recorded_status": "ONLINE",
   "http_status": 200,
-  "latest_response_ms": 347.6,
-  "last_checked": "2026-12-28T00:03:55.901283+00:00",
+  "latest_response_ms": 458.71,
+  "last_checked": "2026-12-28T05:57:50.989855+00:00",
   "monitoring_interval_seconds": 300
 }
