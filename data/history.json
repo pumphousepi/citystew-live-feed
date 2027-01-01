@@ -502,5 +502,11 @@
     "status": "ONLINE",
     "status_code": 200,
     "response_time": 256.31
+  },
+  {
+    "timestamp": "2027-01-01T11:54:15.150538+00:00",
+    "status": "ONLINE",
+    "status_code": 200,
+    "response_time": 336.46
   }
 ]
